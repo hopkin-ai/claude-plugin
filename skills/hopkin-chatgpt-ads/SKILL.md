@@ -194,7 +194,12 @@ If it returns `undefined`, **reload once and re-probe** — the API is absent un
 
 **If not installed:** https://chromewebstore.google.com/detail/hopkin-tag-inspector/ahgjbbnglgnladgimapeecjmhlhmacgg — free, no account. Send the user that link; retrying will not fix it.
 
-**Fuller playbook** — safety rules, operational traps, and three canned probes for auditing *without* the extension (inventory, config diff, safe conversion replay): read the MCP resource `hopkin://tag-inspector/tracking-audit`, or if you cannot read MCP resources, fetch https://www.hopkin.ai/tag-inspector. Prefer it when you can reach it; the summary above is enough to start.
+**Safety rules.** An audit runs on a live site, usually someone's business:
+- Never bypass, solve or work around a CAPTCHA or bot check. If a step is behind one, stop and tell the user which step is blocked.
+- Never submit a real form (demo request, sign-up, checkout) without the user's explicit go-ahead. A submit creates a real lead or order. Name the form and what it will do, and suggest a staging site.
+- Never enter real personal data. If the user approves a submission, use obviously synthetic values unless they supply test data.
+- Do not sign in as the user, buy anything or change the site beyond the navigation you were asked to do.
+- Report what you could not test: a flow you declined to complete is a gap in the audit, so name the conversion that was never observed.
 
 ---
 
