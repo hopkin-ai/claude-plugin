@@ -2,7 +2,7 @@
 
 **Ad performance, creative analysis and competitor ad tracking in Claude.**
 
-Hopkin connects Claude to your Google, Meta, Microsoft, LinkedIn, Reddit, TikTok and ChatGPT Ads accounts, plus Mailchimp, Google Search Console and GA4. Compare performance across Meta and Google without manual reporting, run ad creative analysis and compare creatives, and track competitor ads in the Meta and LinkedIn ad libraries to see their hooks, angles, offers and creative patterns. Hopkin reads campaign data from the ad platforms and does not edit your campaigns, ads or budgets. A few tools do write: the Meta reach forecast creates a reach and frequency prediction in your Meta ad account (it commits no spend), and other tools rename, share, set the default for or revoke your Hopkin connections, track or untrack competitors, turn on creative intelligence for an ad account, send feedback to Hopkin, and create a Stripe checkout link when the organization owner asks to pay.
+Hopkin connects Claude to your Google, Meta, LinkedIn, Reddit, TikTok and ChatGPT Ads accounts, plus Mailchimp, Google Search Console and GA4. Compare performance across Meta and Google without manual reporting, run ad creative analysis and compare creatives, and track competitor ads in the Meta and LinkedIn ad libraries to see their hooks, angles, offers and creative patterns. Hopkin reads campaign data from the ad platforms and does not edit your campaigns, ads or budgets. A few tools do write: the Meta reach forecast creates a reach and frequency prediction in your Meta ad account (it commits no spend), and other tools rename, share, set the default for or revoke your Hopkin connections, track or untrack competitors, turn on creative intelligence for an ad account, send feedback to Hopkin, and create a Stripe checkout link when the organization owner asks to pay.
 
 ## What you can do
 
@@ -51,7 +51,6 @@ One install gives you every supported platform. Each platform has a skill that t
 |---|---|---|
 | Meta (Facebook/Instagram) Ads | `hopkin-meta-ads` | `https://meta.mcp.hopkin.ai/mcp` |
 | Google Ads | `hopkin-google-ads` | `https://google.mcp.hopkin.ai/mcp` |
-| Microsoft Ads (Bing) | `hopkin-microsoft-ads` | `https://microsoft.mcp.hopkin.ai/mcp` |
 | LinkedIn Ads | `hopkin-linkedin-ads` | `https://linkedin.mcp.hopkin.ai/mcp` |
 | Reddit Ads | `hopkin-reddit-ads` | `https://reddit.mcp.hopkin.ai/mcp` |
 | TikTok Ads | `hopkin-tiktok-ads` | `https://tiktok.mcp.hopkin.ai/mcp` |
