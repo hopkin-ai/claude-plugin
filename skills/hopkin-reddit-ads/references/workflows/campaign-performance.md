@@ -183,7 +183,6 @@ For trend analysis, add `"date"` to the breakdown:
 
 ## See Also
 
-- **references/troubleshooting.md** — Common issues and solutions
 - **references/workflows/community-insights.md** — Subreddit-level performance analysis
 - **references/workflows/audience-targeting.md** — Audience and targeting analysis
 - **references/workflows/common-actions.md** — Write operations and optimization guidance

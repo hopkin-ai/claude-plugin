@@ -290,7 +290,6 @@ TikTok advertiser IDs are **numeric strings**. Use them exactly as returned by `
 4. **Invalid status** — Use `ENABLE`, `DISABLE`, or `DELETE` (not ACTIVE/PAUSED)
 5. **No data** — Verify date range and campaign activity; try a broader date range
 6. **Pagination issues** — Use `page`/`page_size` for analytics, `limit`/`cursor` for list tools
-7. See **references/troubleshooting.md** for more
 
 ### Key API Differences from Other Plugins
 
@@ -308,8 +307,6 @@ TikTok advertiser IDs are **numeric strings**. Use them exactly as returned by `
 
 ## Troubleshooting
 
-See **references/troubleshooting.md** for full guidance.
-
 - **"MCP server not found"** — Check that the Hopkin plugin is enabled and its server is signed in (https://app.hopkin.ai/?utm_source=claude-plugin&utm_medium=skill&utm_content=tiktok-ads)
 - **"Not authenticated"** — Use `tiktok_ads_get_login_url` or direct user to https://app.hopkin.ai/?utm_source=claude-plugin&utm_medium=skill&utm_content=tiktok-ads
 - **"Token expired"** — Direct user to reconnect at https://app.hopkin.ai/?utm_source=claude-plugin&utm_medium=skill&utm_content=tiktok-ads
@@ -322,7 +319,6 @@ See **references/troubleshooting.md** for full guidance.
 
 ## Additional Resources
 
-- **references/troubleshooting.md** — Error solutions and debugging steps
 - **references/workflows/campaign-performance.md** — Campaign performance reporting
 - **references/workflows/creative-performance.md** — Video and creative performance analysis
 - **references/workflows/audience-insights.md** — Audience demographic insights

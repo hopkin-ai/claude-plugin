@@ -162,4 +162,3 @@ Use a waterfall chart to show spend contribution by campaign with CPA color enco
 ## See Also
 
 - **references/report-types.md** — Budget field definitions and calculations
-- **references/troubleshooting.md** — Common budget and delivery issues

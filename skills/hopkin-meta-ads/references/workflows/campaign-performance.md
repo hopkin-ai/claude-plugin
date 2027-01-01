@@ -168,4 +168,3 @@ Separate active, paused, and completed campaigns.
 ## See Also
 
 - **references/report-types.md** — Complete metric definitions and field descriptions
-- **references/troubleshooting.md** — Common issues and solutions

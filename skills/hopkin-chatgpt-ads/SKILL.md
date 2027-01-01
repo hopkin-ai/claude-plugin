@@ -245,18 +245,17 @@ If it returns `undefined`, **reload once and re-probe** — the API is absent un
 
 ## Troubleshooting
 
-Common issues and their resolutions are documented in **references/troubleshooting.md**, including:
+Common quick fixes:
 
-- MCP not found or not authenticated
-- Empty reports that returned HTTP 200
-- Ads that appear active but do not serve
-- Micros-vs-currency confusion
-- Conversion reporting not enabled
-- Rate limiting
+- **"MCP server not found" / "Not authenticated"** — Check that the Hopkin plugin is enabled and signed in; connect a key at https://app.hopkin.ai/?utm_source=claude-plugin&utm_medium=skill&utm_content=chatgpt-ads
+- **HTTP 200 with zero rows** — Usually a window misaligned to the account's local day. Get the timezone from `chatgpt_ads_get_ad_account`, pass plain `YYYY-MM-DD` dates, and don't end the window today
+- **Ads active but not serving** — Check `review_status`, then parent ad group and campaign status, flight dates and budget
+- **Budgets look huge** — Budgets and bids are integer micros; insights spend is already in account currency
+- **404 on conversions** — Conversion reporting is not enabled for the account; report delivery only
+- **429** — Rate limited per ad account and per IP; back off
 
 ## Additional Resources
 
-- **references/troubleshooting.md** — diagnostic guide
 - **references/workflows/** — step-by-step report procedures
 - Hopkin dashboard — https://app.hopkin.ai/?utm_source=claude-plugin&utm_medium=skill&utm_content=chatgpt-ads
 - ChatGPT Ads Manager — https://ads.openai.com

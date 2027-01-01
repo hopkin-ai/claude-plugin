@@ -229,13 +229,10 @@ When errors occur:
 2. **Validate inputs** — Ensure audience_id and campaign_id are correct
 3. **Inspect error messages** — Hopkin errors include specific guidance
 4. **Check campaign status** — Campaign reports require the campaign to be in "sent" status
-5. **Consult troubleshooting guide** — See references/troubleshooting.md
 
 ---
 
 ## Troubleshooting
-
-For detailed troubleshooting guidance, see **references/troubleshooting.md**.
 
 Common quick fixes:
 
@@ -251,7 +248,6 @@ Common quick fixes:
 
 For more detailed information:
 
-- **references/troubleshooting.md** — Comprehensive error solutions and debugging steps
 - **references/workflows/campaign-performance.md** — Detailed campaign performance report workflow
 - **references/workflows/audience-insights.md** — Detailed audience insights report workflow
 - **references/workflows/subscriber-analysis.md** — Detailed subscriber analysis workflow

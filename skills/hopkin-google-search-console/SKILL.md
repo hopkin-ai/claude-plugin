@@ -283,13 +283,10 @@ When errors occur:
 2. **Validate site URL** — Ensure the property URL matches exactly (including protocol and trailing slash)
 3. **Inspect error messages** — Hopkin errors include specific guidance
 4. **Check date range** — Ensure start_date <= end_date, and dates are not in the future
-5. **Consult troubleshooting guide** — See references/troubleshooting.md
 
 ---
 
 ## Troubleshooting
-
-For detailed troubleshooting guidance, see **references/troubleshooting.md**.
 
 Common quick fixes:
 
@@ -305,7 +302,6 @@ Common quick fixes:
 
 For more detailed information:
 
-- **references/troubleshooting.md** — Comprehensive error solutions and debugging steps
 - **references/workflows/search-analytics.md** — Detailed search analytics workflow
 - **references/workflows/top-queries.md** — Detailed top queries analysis workflow
 - **references/workflows/performance-comparison.md** — Detailed performance comparison workflow

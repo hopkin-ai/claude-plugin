@@ -76,7 +76,7 @@ State the window and timezone, then the table.
 - **Rank before interpreting.** For "which spent most", sort and name the top entity with its figure.
 - **Respect denominators.** Do not present a CTR derived from a few dozen impressions as a trend.
 - **Currency discipline.** `spend`, `cpc`, `cpm` are decimals already in account currency. Campaign *budgets* are integer micros (1,000,000 = 1 unit) — never mix the two in one column.
-- **Zero rows is a finding.** An empty result over a window the user believes was active usually means a misaligned window, not an idle account. See troubleshooting.
+- **Zero rows is a finding.** An empty result over a window the user believes was active usually means a misaligned window, not an idle account. Check the account timezone and that the window does not end today.
 
 ## Common Failure Modes
 

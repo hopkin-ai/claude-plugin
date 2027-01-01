@@ -226,4 +226,3 @@ For creative fatigue analysis, use a timeseries chart plotting CTR over time per
 
 - **references/workflows/campaign-performance.md** — Campaign-level performance workflow
 - **references/workflows/demographic-insights.md** — Who's responding to your creatives by job function, seniority, etc.
-- **references/troubleshooting.md** — Common issues and solutions
