@@ -190,4 +190,3 @@ Reddit offers **152 interest categories**. When analyzing:
 - **references/workflows/community-insights.md** — Deep subreddit-level performance analysis
 - **references/workflows/campaign-performance.md** — Overall campaign performance analysis
 - **references/workflows/common-actions.md** — Write operations and optimization guidance
-- **references/troubleshooting.md** — Common issues and solutions

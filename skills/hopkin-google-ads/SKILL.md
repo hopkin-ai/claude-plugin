@@ -419,13 +419,10 @@ When errors occur:
 2. **Validate inputs** — Ensure customer ID is 10 digits with no hyphens
 3. **Inspect error messages** — Hopkin errors include specific guidance
 4. **Retry with adjusted parameters** — Try shorter date ranges or simpler queries
-5. **Consult troubleshooting guide** — See references/troubleshooting.md
 
 ---
 
 ## Troubleshooting
-
-For detailed troubleshooting guidance, see **references/troubleshooting.md**.
 
 Common quick fixes:
 
@@ -441,7 +438,6 @@ Common quick fixes:
 
 For more detailed information:
 
-- **references/troubleshooting.md** — Comprehensive error solutions and debugging steps
 - **references/workflows/campaign-performance.md** — Detailed campaign performance report workflow
 - **references/workflows/geo-performance.md** — Detailed geographic performance report workflow
 - **references/workflows/keyword-analysis.md** — Detailed keyword analysis report workflow

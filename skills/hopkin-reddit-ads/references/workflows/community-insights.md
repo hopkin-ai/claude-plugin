@@ -138,4 +138,3 @@ Present as a table sorted by the most relevant metric:
 - **references/workflows/campaign-performance.md** — Overall campaign performance analysis
 - **references/workflows/audience-targeting.md** — Audience and targeting analysis
 - **references/workflows/common-actions.md** — Write operations and optimization guidance
-- **references/troubleshooting.md** — Common issues and solutions

@@ -379,4 +379,3 @@ For video ads, include additional video performance metrics:
 ## See Also
 
 - **references/report-types.md** - Complete creative metric definitions and video metrics
-- **references/troubleshooting.md** — Common issues and solutions

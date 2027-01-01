@@ -381,13 +381,10 @@ When errors occur:
 2. **Validate inputs** — Ensure Ad Account ID starts with "act_", date ranges are valid
 3. **Inspect error messages** — Hopkin errors include specific guidance
 4. **Retry with adjusted parameters** — Try smaller date ranges or fewer breakdowns
-5. **Consult troubleshooting guide** — See references/troubleshooting.md
 
 ---
 
 ## Troubleshooting
-
-For detailed troubleshooting guidance, see **references/troubleshooting.md**.
 
 Common quick fixes:
 
@@ -404,7 +401,6 @@ Common quick fixes:
 For more detailed information:
 
 - **references/report-types.md** — Complete metric definitions, breakdown options, field descriptions
-- **references/troubleshooting.md** — Comprehensive error solutions and debugging steps
 - **references/workflows/campaign-performance.md** — Detailed campaign performance report workflow
 - **references/workflows/ad-creative-performance.md** — Detailed ad creative report workflow
 - **references/workflows/audience-insights.md** — Detailed audience insights report workflow

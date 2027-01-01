@@ -197,4 +197,3 @@ When users manage ads across multiple platforms, help them compare Reddit perfor
 - **references/workflows/campaign-performance.md** — Campaign performance analysis
 - **references/workflows/community-insights.md** — Subreddit-level performance analysis
 - **references/workflows/audience-targeting.md** — Audience and targeting analysis
-- **references/troubleshooting.md** — Common issues and solutions

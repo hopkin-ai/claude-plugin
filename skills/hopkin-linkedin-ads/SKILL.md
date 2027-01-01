@@ -319,13 +319,10 @@ Most Hopkin tools accept numeric IDs. `linkedin_ads_list_creatives` accepts both
 3. **Invalid pivot** — MEMBER_* pivots require `linkedin_ads_get_insights`
 4. **No data** — Verify date range and campaign activity
 5. **Competitor tracked but no ads yet** — The background full collection is still running; say so and check back, don't report "no ads"
-6. See **references/troubleshooting.md** for more
 
 ---
 
 ## Troubleshooting
-
-See **references/troubleshooting.md** for full guidance.
 
 - **"MCP server not found"** — Check that the Hopkin plugin is enabled and its server is signed in
 - **"Not authenticated"** — Direct user to https://app.hopkin.ai/?utm_source=claude-plugin&utm_medium=skill&utm_content=linkedin-ads
@@ -340,7 +337,6 @@ See **references/troubleshooting.md** for full guidance.
 
 ## Additional Resources
 
-- **references/troubleshooting.md** — Error solutions and debugging steps
 - **references/workflows/campaign-performance.md** — Campaign group & campaign performance
 - **references/workflows/demographic-insights.md** — MEMBER_* demographic insights
 - **references/workflows/creative-performance.md** — Creative performance

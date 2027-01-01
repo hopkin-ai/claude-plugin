@@ -156,4 +156,3 @@ After analyzing performance data, provide actionable recommendations based on th
 - **references/workflows/demographic-insights.md** — Audience optimization via MEMBER_* pivots
 - **references/workflows/creative-performance.md** — Creative analysis and optimization
 - **references/workflows/budget-pacing.md** — Budget and bid optimization
-- **references/troubleshooting.md** — Common issues and solutions

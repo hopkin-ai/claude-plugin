@@ -245,4 +245,3 @@ Use a waterfall chart to show spend contribution by campaign group with CPA colo
 ## See Also
 
 - **references/workflows/campaign-performance.md** — Campaign-level ROAS and efficiency analysis
-- **references/troubleshooting.md** — Common issues with budget delivery

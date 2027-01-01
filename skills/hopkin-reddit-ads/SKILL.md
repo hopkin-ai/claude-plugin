@@ -249,7 +249,6 @@ Reddit account IDs are **plain strings** — no prefix conversion needed (unlike
 2. **Account not found** — Verify account ID with `reddit_ads_list_ad_accounts`
 3. **Invalid breakdown** — Max 3 breakdown dimensions; must be from: campaign, ad_group, ad, community, date, country, region, placement, device_os
 4. **No data** — Verify date range and campaign activity
-5. See **references/troubleshooting.md** for more
 
 ### Key API Differences from Other Plugins
 
@@ -264,8 +263,6 @@ Reddit account IDs are **plain strings** — no prefix conversion needed (unlike
 
 ## Troubleshooting
 
-See **references/troubleshooting.md** for full guidance.
-
 - **"MCP server not found"** — Check that the Hopkin plugin is enabled and its server is signed in
 - **"Not authenticated"** — Direct user to https://app.hopkin.ai/?utm_source=claude-plugin&utm_medium=skill&utm_content=reddit-ads
 - **"Token expired"** — Reddit tokens auto-refresh server-side (1-hour expiry); if persistent, reconnect at https://app.hopkin.ai/?utm_source=claude-plugin&utm_medium=skill&utm_content=reddit-ads
@@ -278,7 +275,6 @@ See **references/troubleshooting.md** for full guidance.
 
 ## Additional Resources
 
-- **references/troubleshooting.md** — Error solutions and debugging steps
 - **references/workflows/campaign-performance.md** — Campaign performance reporting
 - **references/workflows/community-insights.md** — Subreddit-level community insights
 - **references/workflows/audience-targeting.md** — Ad group and audience targeting analysis

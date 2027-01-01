@@ -235,4 +235,3 @@ Use a funnel chart for conversion pipeline (impressions → clicks → leads) an
 ## See Also
 
 - **references/workflows/demographic-insights.md** — LinkedIn's MEMBER_* audience pivots
-- **references/troubleshooting.md** — Common issues and solutions

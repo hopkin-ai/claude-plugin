@@ -203,13 +203,10 @@ When errors occur:
 2. **403 insufficient scope** — The Google connection predates GA4 support; user must reconnect at https://app.hopkin.ai/settings?utm_source=claude-plugin&utm_medium=skill&utm_content=google-analytics to grant `analytics.readonly`
 3. **Invalid dimension/metric** — Verify API names with `ga4_get_metadata`
 4. **Property not found** — Verify the property ID with `ga4_list_account_summaries` (provide `refresh: true` if recently added)
-5. **Consult troubleshooting guide** — See references/troubleshooting.md
 
 ---
 
 ## Troubleshooting
-
-For detailed troubleshooting guidance, see **references/troubleshooting.md**.
 
 Common quick fixes:
 
@@ -219,14 +216,6 @@ Common quick fixes:
 - **"Property not found"** — Verify property ID with `ga4_list_account_summaries`
 - **"Invalid dimension or metric"** — Look up valid API names with `ga4_get_metadata`
 - **"No data for today"** — GA4 standard reports lag up to 24-48h; use the realtime report for current activity
-
----
-
-## Additional Resources
-
-For more detailed information:
-
-- **references/troubleshooting.md** — Comprehensive error solutions and debugging steps
 
 ---
 
