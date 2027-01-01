@@ -59,14 +59,14 @@ One install gives you every supported platform. Each platform has a skill that t
 | Google Search Console | `hopkin-google-search-console` | `https://gcs.mcp.hopkin.ai/mcp` |
 | Google Analytics (GA4) | `hopkin-google-analytics` | `https://ga4.mcp.hopkin.ai/mcp` |
 
-The plugin contains only Markdown skills and the MCP server configuration in [`.mcp.json`](.mcp.json). It ships no hooks, scripts, or executables, and runs nothing on your machine.
+The plugin contains Markdown skills and the MCP server configuration in [`.mcp.json`](.mcp.json). It ships no hooks, scripts, or executables. The skills include a tracking audit that, when Claude has control of your browser, has Claude open the site you want audited and run JavaScript in that page to read results from the Hopkin Tag Inspector Chrome extension.
 
 ## Data and privacy
 
-- **Where data goes.** The plugin talks only to the nine Hopkin MCP servers listed above, all on `*.mcp.hopkin.ai` over HTTPS. Those servers call each platform's official API on your behalf, using the accounts you connected at app.hopkin.ai. The skills also contain links for you to open yourself, such as app.hopkin.ai, each platform's ads manager, and the free Hopkin Tag Inspector Chrome extension; the plugin does not fetch them itself.
-- **Authentication.** Each MCP server signs you in with your Hopkin account over OAuth. You connect each ad or analytics account at app.hopkin.ai, which stores the access Hopkin needs to call that platform's API. Most platforms connect with OAuth; ChatGPT Ads has no OAuth, so you paste a ChatGPT Ads API key into app.hopkin.ai. The plugin itself stores no credentials, and never asks you to paste a key into Claude.
+- **Where data goes.** The plugin's tools run on the nine Hopkin MCP servers listed above, all on `*.mcp.hopkin.ai` over HTTPS. Those servers call each platform's official API on your behalf, using the accounts you connected at app.hopkin.ai. The tracking audit runs in your own browser, on the site you choose, with the browser access you gave Claude. The skills and servers also point to web pages such as app.hopkin.ai, each platform's ads manager, the Tag Inspector guide at hopkin.ai, and the extension's Chrome Web Store page, which you or Claude may open.
+- **Authentication.** Each MCP server signs you in with your Hopkin account over OAuth. You connect each ad or analytics account at app.hopkin.ai, which stores the access Hopkin needs to call that platform's API. Most platforms connect with OAuth; ChatGPT Ads has no OAuth, so you paste a ChatGPT Ads API key into app.hopkin.ai. The plugin itself stores no credentials, and its skills tell you to enter keys at app.hopkin.ai, not in Claude.
 - **No campaign edits.** The tools retrieve and analyze reporting data. They do not create, edit, pause, or delete campaigns, ads, or budgets on any platform. The Meta reach forecast creates a reach and frequency prediction in the Meta ad account; the other changes are to your Hopkin workspace itself: renaming, sharing or revoking a connection, tracking a competitor in the ad library, turning on creative intelligence for an ad account, sending feedback to Hopkin when you ask, and creating a Stripe checkout link when the organization owner asks to pay.
-- **Usage logging.** Hopkin records which tools are called and with what parameters, to operate and improve the service.
+- **Usage logging.** Hopkin records which tools are called and with what parameters, and the services Hopkin runs on may process that data, to operate and improve the service.
 
 See the [Privacy Policy](https://www.hopkin.ai/privacy-policy) and [Terms of Service](https://www.hopkin.ai/terms-of-service) for details.
 
