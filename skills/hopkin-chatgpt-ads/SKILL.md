@@ -144,7 +144,7 @@ This MCP does not change the ad account, by design. If the user asks to create, 
 2. **Offer the analysis** that would inform the change
 3. **Offer to report it with `chatgpt_ads_developer_feedback`** (call it only if the user says yes), using `feedback_type: "new_tool"` describing the operation they wanted
 
-Do not attempt a workaround. There is no write path.
+Do not attempt a workaround. There is no write path to the ad account.
 
 ### Feedback to Hopkin
 
